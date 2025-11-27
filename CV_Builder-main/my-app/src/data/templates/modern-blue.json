@@ -1,0 +1,124 @@
+{
+  "id": "modern-blue-gradient",
+  "name": "Modern Blue Gradient",
+  "category": "Design",
+  "style": "modern",
+  "description": "Mẫu CV hai cột với tông xanh gradient cùng typography nổi bật, phù hợp cho designer, marketer hoặc ứng viên sáng tạo.",
+  "tags": ["modern", "blue", "gradient", "two-column", "creative"],
+  "difficultyLevel": "beginner",
+  "recommendedFor": ["Graphic Designer", "Marketing Executive", "Product Designer"],
+  "isPremium": false,
+  "supportsPhoto": true,
+  "thumbnailUrl": "https://res.cloudinary.com/demo/image/upload/v1700000000/templates/modern-blue-gradient-thumb.webp",
+  "previewUrl": "https://res.cloudinary.com/demo/image/upload/v1700000000/templates/modern-blue-gradient-preview.webp",
+  "templateStructure": {
+    "layout": "two-column",
+    "sections": [
+      {
+        "name": "Profile",
+        "title": "Hồ sơ",
+        "fields": ["photo", "name", "title", "summary", "contact.email", "contact.phone", "contact.location", "contact.website"]
+      },
+      {
+        "name": "Experience",
+        "title": "Kinh nghiệm",
+        "fields": ["company", "position", "duration", "description", "achievement"]
+      },
+      {
+        "name": "Education",
+        "title": "Học vấn",
+        "fields": ["school", "degree", "year", "gpa"]
+      },
+      {
+        "name": "Skills",
+        "title": "Kỹ năng",
+        "fields": ["skillName", "level", "tool"]
+      },
+      {
+        "name": "Projects",
+        "title": "Dự án",
+        "fields": ["projectName", "role", "stack", "impact"]
+      }
+    ]
+  },
+  "designConfig": {
+    "fonts": {
+      "body": "Inter",
+      "heading": "Poppins",
+      "accent": "Space Grotesk"
+    },
+    "colors": {
+      "primary": "#2563EB",
+      "secondary": "#D0E7FF",
+      "accent": "#0EA5E9",
+      "background": "#F8FAFC",
+      "textDark": "#0B1A2B",
+      "textMuted": "#64748B"
+    },
+    "spacing": {
+      "margin": "20mm",
+      "padding": "18px",
+      "gutter": "28px"
+    },
+    "decorations": {
+      "avatarShape": "circle",
+      "sectionDivider": "gradient-bar",
+      "bulletStyle": "outlined-dot"
+    }
+  },
+  "sampleData": {
+    "name": "Nguyễn Minh Châu",
+    "title": "Product Designer",
+    "summary": "4 năm kinh nghiệm thiết kế trải nghiệm số, đam mê tạo ra sản phẩm trực quan và nhất quán.",
+    "photo": "https://res.cloudinary.com/demo/image/upload/v1699999999/avatars/minh-chau.png",
+    "contact": {
+      "email": "chau.design@example.com",
+      "phone": "+84 912 345 678",
+      "location": "Quận 1, TP. Hồ Chí Minh",
+      "website": "https://behance.net/minhchau"
+    },
+    "experience": [
+      {
+        "company": "Lumina Studio",
+        "position": "Senior Product Designer",
+        "duration": "2022 - nay",
+        "description": "Dẫn dắt quá trình khám phá và prototyping các sản phẩm web & mobile.",
+        "achievement": "Tăng 27% tỉ lệ giữ chân người dùng sau khi cải tiến onboarding."
+      },
+      {
+        "company": "Nova Creative",
+        "position": "UI/UX Designer",
+        "duration": "2020 - 2022",
+        "description": "Thiết kế hệ thống component và guideline thống nhất cho 3 sản phẩm song song.",
+        "achievement": "Giảm 35% thời gian bàn giao nhờ xây dựng design system."
+      }
+    ],
+    "education": [
+      {
+        "school": "ĐH Mỹ thuật Công nghiệp",
+        "degree": "Cử nhân Thiết kế đồ hoạ",
+        "year": "2016 - 2020",
+        "gpa": 3.6
+      }
+    ],
+    "skills": [
+      { "skillName": "Figma", "level": "Expert", "tool": "Auto Layout, Variables" },
+      { "skillName": "UX Research", "level": "Advanced", "tool": "Interview, Usability Test" },
+      { "skillName": "Motion", "level": "Intermediate", "tool": "After Effects" }
+    ],
+    "projects": [
+      {
+        "projectName": "Finfy Banking App",
+        "role": "Lead Designer",
+        "stack": ["Design System", "Micro Interaction"],
+        "impact": "Giảm 42% lỗi thao tác khi chuyển khoản."
+      },
+      {
+        "projectName": "Orbit Travel",
+        "role": "Product Designer",
+        "stack": ["Responsive Web", "Booking Flow"],
+        "impact": "Tăng 18% conversion rate trang đặt tour."
+      }
+    ]
+  }
+}
